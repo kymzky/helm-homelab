@@ -2,6 +2,14 @@ apiVersion: v1
 entries:
   adguard-home:
   - apiVersion: v2
+    created: "2026-12-06T12:50:47.871590735Z"
+    digest: d06c80d03cd2f963880cb7e2ffc5f1cad5abab3a6ce543eb55860c629a2d5c56
+    name: adguard-home
+    type: application
+    urls:
+    - https://github.com/kymzky/helm-homelab/releases/download/adguard-home-2.0.1/adguard-home-2.0.1.tgz
+    version: 2.0.1
+  - apiVersion: v2
     created: "2026-11-26T19:35:09.42710535Z"
     digest: db26c749662436902ca34b29bd03ebd2ac3513331c01327580936d09bdeb2da8
     name: adguard-home
@@ -833,4 +841,4 @@ entries:
     urls:
     - https://github.com/kymzky/helm-homelab/releases/download/wg-easy-1.0.0/wg-easy-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-06T12:48:35.835284619Z"
+generated: "2026-12-06T12:50:47.871837941Z"
