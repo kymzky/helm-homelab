@@ -448,6 +448,18 @@ entries:
     version: 0.0.1
   navidrome:
   - apiVersion: v2
+    created: "2026-12-06T12:48:35.835133493Z"
+    dependencies:
+    - name: common
+      repository: http://bjw-s-labs.github.io/helm-charts/
+      version: 0.2.2
+    digest: 789720ff6db7143e8e784de233ecb4ea1b71f8a8341aba8795f419ea8203a4a8
+    name: navidrome
+    type: application
+    urls:
+    - https://github.com/kymzky/helm-homelab/releases/download/navidrome-1.6.0/navidrome-1.6.0.tgz
+    version: 1.6.0
+  - apiVersion: v2
     created: "2026-10-01T16:43:33.51526131Z"
     dependencies:
     - name: common
@@ -821,4 +833,4 @@ entries:
     urls:
     - https://github.com/kymzky/helm-homelab/releases/download/wg-easy-1.0.0/wg-easy-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-26T19:35:09.427294897Z"
+generated: "2026-12-06T12:48:35.835284619Z"
