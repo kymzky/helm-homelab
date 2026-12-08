@@ -7,7 +7,7 @@ replicaCount: 1
 image:
   repository: adguard/adguardhome
   pullPolicy: IfNotPresent
-  tag: "v1.0.1"
+  tag: "v1.0.2"
 
 imagePullSecrets: []
 nameOverride: ""
